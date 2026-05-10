@@ -31,3 +31,22 @@ node index.js
 
 ## 👨‍💻 Autor
 Tiago Oliveira
+
+LinkedIn:
+https://www.linkedin.com/in/tiago-oliveira-tech/
+
+
+## 👨‍🏫 Professor
+Felipe Silva Aguiar
+
+LinkedIn:
+https://www.linkedin.com/in/felipeaguiar-exe/
+
+## 📖 Plataforma
+DIO - Digital Innovation One
+
+Site:
+https://web.dio.me/home
+
+LinkedIn:
+https://www.linkedin.com/school/dio-makethechange/posts/?feedView=all

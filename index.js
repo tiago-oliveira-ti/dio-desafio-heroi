@@ -31,5 +31,7 @@ for (let i = 0; i < 1; i++) {
 }     
 
 console.log("O jogador " + nome + " tem " + xp +  "XP e está no nivel " + nivel  )
+
+
  
     
